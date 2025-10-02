@@ -70,6 +70,16 @@ function Skills() {
                 85%
               </div>
             </div>
+                    <h5>Responsive Design</h5>
+            <div className="progress mb-3">
+              <div
+                className="progress-bar bg-secondary"
+                role="progressbar"
+                style={{ width: "85%" }}
+              >
+                85%
+              </div>
+            </div>
           </div>
         </div>
       </div>
